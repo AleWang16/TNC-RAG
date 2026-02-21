@@ -12,7 +12,6 @@ def main():
     print(parent_dir)
     print(training_dir)
     print(output_dir)
-
     for filename in os.listdir(training_dir):
 
         file_path = os.path.join(training_dir, filename)
